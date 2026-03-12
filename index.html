@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КомпТрейд — комплектующие для ПК</title>
+    <meta
+      name="description"
+      content="КомпТрейд — магазин комплектующих для ПК: процессоры, видеокарты, SSD, память, охлаждение и мониторы."
+    />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand" aria-label="КомпТрейд">
+            <span class="brand-mark">KT</span>
+            <span>
+              <strong>КомпТрейд</strong>
+              <small>Комплектующие для ПК</small>
+            </span>
+          </a>
+
+          <nav class="main-nav" aria-label="Основная навигация">
+            <a href="#catalog">Каталог</a>
+            <a href="#featured">Популярное</a>
+            <a href="#about">О магазине</a>
+          </nav>
+
+          <button class="header-button" type="button" data-open-chat>
+            Открыть консультанта
+          </button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero container">
+          <div class="hero-copy reveal">
+            <span class="eyebrow">Магазин комплектующих для ПК</span>
+            <h1>КомпТрейд</h1>
+            <p>
+              Процессоры, видеокарты, материнские платы, память, накопители,
+              блоки питания, охлаждение и мониторы для сборки и апгрейда ПК.
+            </p>
+            <div class="hero-actions">
+              <a class="primary-button" href="#catalog">Смотреть каталог</a>
+              <button class="secondary-button" type="button" data-open-chat>
+                Спросить о товаре
+              </button>
+            </div>
+            <ul class="hero-points" aria-label="Категории магазина">
+              <li>Комплектующие</li>
+              <li>Периферия</li>
+              <li>Готовые решения для апгрейда</li>
+            </ul>
+          </div>
+
+          <article class="hero-card reveal reveal-delay-1">
+            <img src="assets/images/gpu-featured.jpg" alt="Видеокарта" />
+            <div class="hero-card-body">
+              <span class="product-label">Популярная категория</span>
+              <h2>Видеокарты</h2>
+              <p>
+                Игровые и рабочие решения для современных сборок с акцентом на
+                производительность и охлаждение.
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section class="catalog container" id="catalog">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Каталог</span>
+            <h2>Категории товаров</h2>
+          </div>
+
+          <div class="search-panel reveal reveal-delay-1">
+            <label class="search-box" for="categorySearch">
+              <span>Поиск по категориям</span>
+              <input
+                id="categorySearch"
+                type="search"
+                placeholder="Например, процессоры или SSD"
+                autocomplete="off"
+              />
+            </label>
+          </div>
+
+          <div class="card-grid" id="categoryGrid">
+            <article class="catalog-card reveal" data-title="Материнские платы">
+              <img src="assets/images/motherboard.jpg" alt="Материнская плата" loading="lazy" />
+              <div class="card-content">
+                <h3>Материнские платы</h3>
+                <p>Основа для домашних, офисных и игровых сборок ПК.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Процессоры">
+              <img src="assets/images/cpu.jpg" alt="Процессор" loading="lazy" />
+              <div class="card-content">
+                <h3>Процессоры</h3>
+                <p>Решения для повседневных задач, игр и рабочих станций.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Видеокарты">
+              <img src="assets/images/gpu.jpg" alt="Видеокарта" loading="lazy" />
+              <div class="card-content">
+                <h3>Видеокарты</h3>
+                <p>Модели для графики, игр и ускорения рабочих процессов.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Оперативная память">
+              <img src="assets/images/ram.jpg" alt="Оперативная память" loading="lazy" />
+              <div class="card-content">
+                <h3>Оперативная память</h3>
+                <p>Модули памяти для апгрейда и новых конфигураций ПК.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="SSD и накопители">
+              <img src="assets/images/storage.jpg" alt="SSD накопитель" loading="lazy" />
+              <div class="card-content">
+                <h3>SSD и накопители</h3>
+                <p>Быстрая загрузка системы, игр, программ и рабочих файлов.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Блоки питания">
+              <img src="assets/images/psu.jpg" alt="Блок питания" loading="lazy" />
+              <div class="card-content">
+                <h3>Блоки питания</h3>
+                <p>Стабильное питание компонентов для сборок разного класса.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Охлаждение">
+              <img src="assets/images/cooling.jpg" alt="Система охлаждения" loading="lazy" />
+              <div class="card-content">
+                <h3>Охлаждение</h3>
+                <p>Воздушные и другие решения для поддержания температуры.</p>
+              </div>
+            </article>
+
+            <article class="catalog-card reveal" data-title="Мониторы">
+              <img src="assets/images/monitor.jpg" alt="Монитор" loading="lazy" />
+              <div class="card-content">
+                <h3>Мониторы</h3>
+                <p>Модели для офиса, дома, игр и повседневной работы.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="featured container" id="featured">
+          <div class="section-heading reveal">
+            <span class="eyebrow">Популярное</span>
+            <h2>Товары и решения</h2>
+          </div>
+
+          <div class="featured-grid">
+            <article class="featured-card featured-large reveal">
+              <img src="assets/images/cpu-featured.jpg" alt="Процессор для ПК" loading="lazy" />
+              <div class="featured-copy">
+                <span class="product-label">Процессоры</span>
+                <h3>Решения для сборки и апгрейда</h3>
+                <p>
+                  Линейки процессоров для повседневных задач, игр и рабочих
+                  конфигураций.
+                </p>
+              </div>
+            </article>
+
+            <article class="featured-card reveal reveal-delay-1">
+              <div class="featured-copy compact">
+                <span class="product-label">Видеокарты</span>
+                <h3>Игровые и графические конфигурации</h3>
+                <p>Подбор решений по задачам, разрешению и производительности.</p>
+              </div>
+              <img src="assets/images/gpu-featured.jpg" alt="Мощная видеокарта" loading="lazy" />
+            </article>
+
+            <article class="info-card reveal reveal-delay-2">
+              <span class="eyebrow">О магазине</span>
+              <h3 id="about">КомпТрейд</h3>
+              <p>
+                Магазин специализируется на комплектующих для ПК и товарах для
+                апгрейда систем. В каталоге собраны процессоры, видеокарты,
+                материнские платы, память, накопители, блоки питания,
+                охлаждение и мониторы.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <button class="chat-fab" type="button" data-open-chat aria-label="Открыть чат">
+      <span class="chat-fab-icon">💬</span>
+      <span class="chat-fab-text">
+        <strong>Консультант</strong>
+        <small>Подбор товаров КомпТрейд</small>
+      </span>
+    </button>
+
+    <div class="chat-overlay" id="chatOverlay" hidden>
+      <div class="chat-panel" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
+        <div class="chat-panel-header">
+          <div>
+            <span class="eyebrow light">КомпТрейд</span>
+            <h2 id="chatTitle">Консультант по товарам</h2>
+          </div>
+          <button class="chat-close" type="button" data-close-chat aria-label="Закрыть чат">
+            ✕
+          </button>
+        </div>
+
+        <div class="chat-frame-wrap">
+          <div class="chat-error-message is-hidden" id="chatErrorMessage" role="status" aria-live="polite">
+            <p>Если чат не загрузился, откройте его отдельно</p>
+            <a
+              class="secondary-button chat-inline-link"
+              href="https://udify.app/chatbot/Za3LjFnXtKAxzHLW"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Открыть чат отдельно
+            </a>
+          </div>
+          <iframe
+            id="difyFrame"
+            title="КомпТрейд Dify"
+            src="https://udify.app/chatbot/Za3LjFnXtKAxzHLW"
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="microphone; clipboard-write"
+          ></iframe>
+        </div>
+
+      </div>
+    </div>
+
+    <script src="assets/js/app.js"></script>
+  </body>
+</html>
